@@ -1,0 +1,69 @@
+@import "tailwindcss";
+
+:root {
+  --navy: #000a3c;
+  --navy-light: #0d1a5c;
+  --crimson: #8a1f2b;
+  --crimson-dark: #6e1822;
+  --white: #ffffff;
+  --gray-light: #f4f6f8;
+  --gray-medium: #e4e7eb;
+  --gray-dark: #667085;
+  --text-dark: #101828;
+}
+
+@theme inline {
+  --color-navy: var(--navy);
+  --color-navy-light: var(--navy-light);
+  --color-crimson: var(--crimson);
+  --color-crimson-dark: var(--crimson-dark);
+  --color-gray-light: var(--gray-light);
+  --color-gray-medium: var(--gray-medium);
+  --color-gray-dark: var(--gray-dark);
+  --color-text-dark: var(--text-dark);
+  --font-sans: var(--font-inter);
+  --font-display: var(--font-oswald);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--white);
+  color: var(--text-dark);
+  font-family: var(--font-inter), system-ui, sans-serif;
+}
+
+.font-display {
+  font-family: var(--font-oswald), system-ui, sans-serif;
+}
+
+/* Athletic diagonal stripe utility */
+.stripe-accent::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: -2rem;
+  width: 4rem;
+  height: 100%;
+  background: linear-gradient(
+    135deg,
+    transparent 40%,
+    rgba(138, 31, 43, 0.15) 40%,
+    rgba(138, 31, 43, 0.15) 60%,
+    transparent 60%
+  );
+  transform: skewX(-12deg);
+  pointer-events: none;
+}
+
+/* Focus styles for accessibility */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--crimson);
+  outline-offset: 2px;
+}
