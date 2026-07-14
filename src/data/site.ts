@@ -6,16 +6,19 @@ export const siteConfig: SiteConfig = {
   mascot: "Chiefs",
   tagline:
     "Home of the Chiefs — building champions in competition, character, and classroom.",
-  address: "1 Chiefs Drive, Senatobia, MS 38668",
+  address: "One Chiefs Drive, Senatobia, MS 38668",
   phone: "(662) 562-4494",
-  email: "athletics@magnoliaheights.com",
-  alertText: "2026 Fall Sports Registration Now Open",
-  alertLink: "/contact",
+  email: "jlong@magnoliaheights.com",
+  alertText: "2026–2027 Partnership Opportunities Now Open",
+  alertLink: "/boosters",
+  ticketsUrl:
+    "https://fan.hudl.com/usa/ms/senatobia/organization/15052/magnolia-heights-high-school",
+  livestreamUrl: "https://mhschieftv.com",
+  schoolWebsiteUrl: "https://www.magnoliaheights.com",
   social: [
-    { platform: "Facebook", url: "https://facebook.com" },
-    { platform: "Twitter", url: "https://twitter.com" },
-    { platform: "Instagram", url: "https://instagram.com" },
-    { platform: "YouTube", url: "https://youtube.com" },
+    { platform: "Facebook", url: "https://www.facebook.com/magnoliaheightath/" },
+    { platform: "Twitter", url: "https://x.com/MHS_Chiefs_Ath" },
+    { platform: "Instagram", url: "https://www.instagram.com/mag.heights2025/" },
   ],
 };
 
@@ -27,6 +30,8 @@ export const navLinks = [
   { label: "News", href: "/news" },
   { label: "Facilities", href: "/facilities" },
   { label: "Boosters", href: "/boosters" },
+  { label: "Coaches", href: "/coaches" },
+  { label: "Hall of Fame", href: "/hall-of-fame" },
   { label: "Tickets", href: "/tickets" },
   { label: "Contact", href: "/contact" },
 ];

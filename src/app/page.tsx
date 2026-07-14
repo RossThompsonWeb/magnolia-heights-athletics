@@ -12,7 +12,7 @@ import { SponsorGrid } from "@/components/SponsorGrid";
 import { Button } from "@/components/Button";
 import { sports } from "@/data/sports";
 import { newsArticles } from "@/data/news";
-import { coaches } from "@/data/coaches";
+import { getFeaturedCoaches } from "@/data/coaches";
 import { facilities } from "@/data/facilities";
 import { sponsors } from "@/data/sponsors";
 
@@ -68,9 +68,14 @@ export default function HomePage() {
             subtitle="Dedicated leaders shaping the next generation of Chiefs."
           />
           <div className="grid gap-6 md:grid-cols-3">
-            {coaches.map((coach) => (
+            {getFeaturedCoaches().map((coach) => (
               <CoachCard key={coach.id} coach={coach} />
             ))}
+          </div>
+          <div className="mt-8 text-center">
+            <Button href="/coaches" variant="secondary">
+              View All Coaches
+            </Button>
           </div>
         </div>
       </section>
@@ -98,14 +103,14 @@ export default function HomePage() {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <SectionTitle
             title="Support Magnolia Heights Athletics"
-            subtitle="Partner with Magnolia Heights Athletics and help support our student-athletes, teams, and facilities."
+            subtitle="Partner with Magnolia Heights Athletics and help create meaningful experiences for our student-athletes, coaches, families, and fans."
             align="center"
           />
           <SponsorGrid sponsors={sponsors} />
           <div className="mt-10 flex flex-wrap justify-center gap-4">
-            <Button href="/boosters">Become a Sponsor</Button>
-            <Button href="/boosters" variant="secondary">
-              Join Booster Club
+            <Button href="/boosters">View Partnership Levels</Button>
+            <Button href="/boosters#partnership-form" variant="secondary">
+              Sign Up Now
             </Button>
           </div>
         </div>

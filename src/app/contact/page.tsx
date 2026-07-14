@@ -7,8 +7,9 @@ import { Button } from "@/components/Button";
 import { siteConfig } from "@/data/site";
 import { coaches } from "@/data/coaches";
 import { sports } from "@/data/sports";
-import { MapPin, Phone, Mail } from "lucide-react";
+import { MapPin, Phone, Mail, FileText, ExternalLink } from "lucide-react";
 import { SocialIcon } from "@/components/SocialIcons";
+import { athleticsForms } from "@/data/forms";
 
 export default function ContactPage() {
   const ad = coaches.find((c) => c.role === "Athletic Director") ?? coaches[1];
@@ -60,18 +61,18 @@ export default function ContactPage() {
                   Follow Us
                 </h3>
                 <div className="flex gap-3">
-                  {["Facebook", "Twitter", "Instagram", "YouTube"].map(
-                    (platform) => (
-                      <a
-                        key={platform}
-                        href="#"
-                        className="flex h-10 w-10 items-center justify-center rounded-full bg-navy text-white transition-colors hover:bg-crimson"
-                        aria-label={platform}
-                      >
-                        <SocialIcon platform={platform} />
-                      </a>
-                    )
-                  )}
+                  {siteConfig.social.map((s) => (
+                    <a
+                      key={s.platform}
+                      href={s.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="flex h-10 w-10 items-center justify-center rounded-full bg-navy text-white transition-colors hover:bg-crimson"
+                      aria-label={s.platform}
+                    >
+                      <SocialIcon platform={s.platform} />
+                    </a>
+                  ))}
                 </div>
               </div>
 
@@ -162,6 +163,37 @@ export default function ContactPage() {
                   Send Message
                 </Button>
               </form>
+            </div>
+          </div>
+
+          <div className="mt-12">
+            <SectionTitle
+              title="Athletics Forms"
+              subtitle="Download important documents for student-athletes and families."
+            />
+            <div className="grid gap-4 md:grid-cols-2">
+              {athleticsForms.map((form) => (
+                <a
+                  key={form.id}
+                  href={form.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="group flex items-start gap-4 rounded-lg border border-gray-200 bg-white p-5 shadow-sm transition-shadow hover:shadow-md"
+                >
+                  <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg bg-navy text-white transition-colors group-hover:bg-crimson">
+                    <FileText className="h-6 w-6" />
+                  </div>
+                  <div className="flex-1">
+                    <p className="flex items-center gap-2 font-display text-lg font-bold uppercase text-navy">
+                      {form.title}
+                      <ExternalLink className="h-4 w-4 text-crimson" />
+                    </p>
+                    <p className="mt-1 text-sm text-gray-dark">
+                      {form.description}
+                    </p>
+                  </div>
+                </a>
+              ))}
             </div>
           </div>
 

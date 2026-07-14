@@ -23,6 +23,7 @@
   --color-text-dark: var(--text-dark);
   --font-sans: var(--font-inter);
   --font-display: var(--font-oswald);
+  --font-script: var(--font-caveat);
 }
 
 html {
@@ -37,6 +38,10 @@ body {
 
 .font-display {
   font-family: var(--font-oswald), system-ui, sans-serif;
+}
+
+.font-script {
+  font-family: var(--font-caveat), cursive;
 }
 
 /* Athletic diagonal stripe utility */

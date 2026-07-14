@@ -3,7 +3,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { useState } from "react";
-import { Menu, X } from "lucide-react";
+import { Menu, Radio } from "lucide-react";
 import { navLinks, siteConfig } from "@/data/site";
 import { Button } from "./Button";
 import { MobileNav } from "./MobileNav";
@@ -44,11 +44,23 @@ export function Header() {
                 {link.label}
               </Link>
             ))}
+            <a
+              href={siteConfig.schoolWebsiteUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="rounded px-3 py-2 text-sm font-medium text-navy transition-colors hover:bg-gray-light hover:text-crimson"
+            >
+              School Site
+            </a>
           </nav>
 
-          <div className="flex items-center gap-3">
-            <Button href="/schedules" className="hidden md:inline-flex !text-xs">
-              View Schedule
+          <div className="flex items-center gap-2 sm:gap-3">
+            <Button
+              href={siteConfig.livestreamUrl}
+              className="!px-3 !text-xs sm:!px-5"
+            >
+              <Radio className="mr-1.5 h-3.5 w-3.5" aria-hidden="true" />
+              Watch Live
             </Button>
             <button
               type="button"

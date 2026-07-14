@@ -8,6 +8,8 @@ export const images = {
   girlsBasketball: "https://images.unsplash.com/photo-1519861531473-920d2be7f764?w=800&q=80",
   volleyball: "https://images.unsplash.com/photo-1612872087720-bb876e2e67d1?w=800&q=80",
   soccer: "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=800&q=80",
+  partnershipHero:
+    "https://images.unsplash.com/photo-1551958219-acbc608c6377?w=900&q=80",
   golf: "https://images.unsplash.com/photo-1535131749006-b7f58c99034b?w=800&q=80",
   tennis: "https://images.unsplash.com/photo-1554068865-24cecd4e1b51?w=800&q=80",
   crossCountry: "https://images.unsplash.com/photo-1476480862128-209bfaa8efa8?w=800&q=80",

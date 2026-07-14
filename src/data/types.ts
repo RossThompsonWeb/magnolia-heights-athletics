@@ -40,6 +40,8 @@ export interface Coach {
   sport?: string;
   email: string;
   image: string;
+  bio?: string;
+  featured?: boolean;
 }
 
 export interface RosterPlayer {
@@ -58,6 +60,7 @@ export interface SponsorshipLevel {
   id: string;
   name: string;
   price: string;
+  description?: string;
   benefits: string[];
 }
 
@@ -87,5 +90,8 @@ export interface SiteConfig {
   email: string;
   alertText: string;
   alertLink: string;
+  ticketsUrl: string;
+  livestreamUrl: string;
+  schoolWebsiteUrl: string;
   social: { platform: string; url: string }[];
 }

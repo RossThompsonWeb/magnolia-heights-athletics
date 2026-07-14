@@ -1,8 +1,8 @@
 "use client";
 
 import Link from "next/link";
-import { X } from "lucide-react";
-import { navLinks } from "@/data/site";
+import { Radio, X } from "lucide-react";
+import { navLinks, siteConfig } from "@/data/site";
 import { Button } from "./Button";
 
 interface MobileNavProps {
@@ -48,9 +48,22 @@ export function MobileNav({ open, onClose }: MobileNavProps) {
               {link.label}
             </Link>
           ))}
+          <a
+            href={siteConfig.schoolWebsiteUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            onClick={onClose}
+            className="block rounded-md px-4 py-3 text-base font-medium text-navy hover:bg-gray-light hover:text-crimson"
+          >
+            School Website
+          </a>
         </div>
-        <div className="border-t border-gray-200 p-4">
-          <Button href="/schedules" className="w-full">
+        <div className="space-y-3 border-t border-gray-200 p-4">
+          <Button href={siteConfig.livestreamUrl} className="w-full">
+            <Radio className="mr-2 h-4 w-4" aria-hidden="true" />
+            Watch Live on ChiefTV
+          </Button>
+          <Button href="/schedules" variant="secondary" className="w-full">
             View Schedule
           </Button>
         </div>

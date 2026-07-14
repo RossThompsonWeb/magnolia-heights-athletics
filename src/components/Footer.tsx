@@ -2,6 +2,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { navLinks, siteConfig } from "@/data/site";
 import { sports } from "@/data/sports";
+import { athleticsForms } from "@/data/forms";
 import { SocialIcon } from "./SocialIcons";
 
 export function Footer() {
@@ -30,6 +31,14 @@ export function Footer() {
             <p className="text-sm text-white/70">{siteConfig.address}</p>
             <p className="mt-2 text-sm text-white/70">{siteConfig.phone}</p>
             <p className="text-sm text-white/70">{siteConfig.email}</p>
+            <a
+              href={siteConfig.schoolWebsiteUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="mt-4 inline-flex text-sm font-semibold text-crimson transition-colors hover:text-white"
+            >
+              Visit School Website →
+            </a>
           </div>
 
           <div>
@@ -45,6 +54,28 @@ export function Footer() {
                   >
                     {link.label}
                   </Link>
+                </li>
+              ))}
+              <li>
+                <a
+                  href={siteConfig.schoolWebsiteUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-sm text-white/70 transition-colors hover:text-white"
+                >
+                  School Website
+                </a>
+              </li>
+              {athleticsForms.map((form) => (
+                <li key={form.id}>
+                  <a
+                    href={form.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-sm text-white/70 transition-colors hover:text-white"
+                  >
+                    {form.title}
+                  </a>
                 </li>
               ))}
             </ul>
@@ -86,6 +117,14 @@ export function Footer() {
                 </a>
               ))}
             </div>
+            <a
+              href={siteConfig.livestreamUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="mt-4 inline-flex text-sm font-semibold uppercase tracking-wide text-crimson transition-colors hover:text-white"
+            >
+              Watch Live on ChiefTV →
+            </a>
           </div>
         </div>
 
