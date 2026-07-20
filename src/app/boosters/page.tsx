@@ -1,7 +1,17 @@
 "use client";
 
-import Image from "next/image";
-import Link from "next/link";
+import { PageLayout } from "@/components/PageLayout";
+import { Button } from "@/components/Button";
+import { PayPalQR } from "@/components/PayPalQR";
+import { siteConfig } from "@/data/site";
+import { images } from "@/data/images";
+import {
+  sponsorshipLevels,
+  partnershipPillars,
+  levelUpBenefits,
+  levelUpBonusOptions,
+  addonOpportunities,
+} from "@/data/sponsors";
 import {
   Building2,
   CalendarDays,
@@ -12,17 +22,8 @@ import {
   Smartphone,
   TrendingUp,
 } from "lucide-react";
-import { PageLayout } from "@/components/PageLayout";
-import { Button } from "@/components/Button";
-import { siteConfig } from "@/data/site";
-import { images } from "@/data/images";
-import {
-  sponsorshipLevels,
-  partnershipPillars,
-  levelUpBenefits,
-  levelUpBonusOptions,
-  addonOpportunities,
-} from "@/data/sponsors";
+import Image from "next/image";
+import Link from "next/link";
 
 export default function BoostersPage() {
   return (
@@ -317,20 +318,31 @@ export default function BoostersPage() {
             <p className="mt-3 text-white/80">
               The process is simple. Fill out the partnership form and our team
               will follow up with package details, availability, and next steps.
+              Or pay now with PayPal using the QR code below.
             </p>
           </div>
           <div className="flex w-full flex-col gap-3 sm:w-auto sm:flex-row lg:flex-col">
-            <Button href="#partnership-form" className="whitespace-nowrap">
-              Submit Partnership Form
+            <Button href="#pay-now" className="whitespace-nowrap">
+              Pay with PayPal
             </Button>
             <Button
-              href="/contact"
+              href="#partnership-form"
               variant="outline-white"
               className="whitespace-nowrap"
             >
-              Questions? Let&apos;s Connect.
+              Submit Partnership Form
             </Button>
           </div>
+        </div>
+      </section>
+
+      {/* PayPal QR */}
+      <section id="pay-now" className="scroll-mt-24 bg-gray-light py-16">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <PayPalQR
+            title="Pay Sponsors & Donations via PayPal"
+            description="Scan to pay partnership packages, add-ons, or donations through PayPal. In the payment note, include your business name and package (example: “Varsity Partner – ABC Company”)."
+          />
         </div>
       </section>
 

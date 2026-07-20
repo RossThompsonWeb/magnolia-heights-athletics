@@ -10,6 +10,7 @@ import { sports } from "@/data/sports";
 import { MapPin, Phone, Mail, FileText, ExternalLink } from "lucide-react";
 import { SocialIcon } from "@/components/SocialIcons";
 import { athleticsForms } from "@/data/forms";
+import { PayPalQR } from "@/components/PayPalQR";
 
 export default function ContactPage() {
   const ad = coaches.find((c) => c.role === "Athletic Director") ?? coaches[1];
@@ -164,6 +165,14 @@ export default function ContactPage() {
                 </Button>
               </form>
             </div>
+          </div>
+
+          <div className="mt-12">
+            <SectionTitle
+              title="Make a Payment"
+              subtitle="Scan to pay Magnolia Heights Athletics through PayPal."
+            />
+            <PayPalQR />
           </div>
 
           <div className="mt-12">

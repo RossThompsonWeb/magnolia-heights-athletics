@@ -15,6 +15,7 @@ export const siteConfig: SiteConfig = {
     "https://fan.hudl.com/usa/ms/senatobia/organization/15052/magnolia-heights-high-school",
   livestreamUrl: "https://mhschieftv.com",
   schoolWebsiteUrl: "https://www.magnoliaheights.com",
+  paypalQrPath: "/images/paypal-qr.png",
   social: [
     { platform: "Facebook", url: "https://www.facebook.com/magnoliaheightath/" },
     { platform: "Twitter", url: "https://x.com/MHS_Chiefs_Ath" },

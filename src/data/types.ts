@@ -93,5 +93,6 @@ export interface SiteConfig {
   ticketsUrl: string;
   livestreamUrl: string;
   schoolWebsiteUrl: string;
+  paypalQrPath: string;
   social: { platform: string; url: string }[];
 }
